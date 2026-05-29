@@ -1,0 +1,9 @@
+[package]
+name = "plato-policy"
+version = "0.1.0"
+edition = "2021"
+description = "Policy engine that gates what agents can do"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
